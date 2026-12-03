@@ -3,8 +3,8 @@
 proving energy savings are real, with receipts on the blockchain (our buildings fixed, our hashes on-chain)
 
 - 🏢 retrofits in, verified savings out: HVAC, lighting, envelope and more
-- 📏 measurement and verification with **IPMVP Option C** (whole facility, weather-adjusted, uncertainty-checked)
-- 🔐 every result hashed, signed and anchored on Ethereum (Sepolia for now)
+- 📏 measurement and verification withAI for the data, **IPMVP Option A, B, C and D** (whole facility, weather-adjusted, uncertainty-checked) for the measurements and Blockchain for the results
+- 🔐 every result hashed, signed and anchored on any blockchain [Ethereum and Sepolia for now]
 - 🤝 savings split fairly between installers and investors, by performance contract
 - 🐍 Python · FastAPI · Solidity · Foundry · a little bit of maths that keeps us honest
 
